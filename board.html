@@ -1,0 +1,139 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>SKYFLICK: live leaderboard</title>
+    <link rel="icon"
+          href="data:image/svg+xml,%3Csvg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 32 32%22%3E%3Ccircle cx=%2216%22 cy=%2216%22 r=%2213%22 fill=%22none%22 stroke=%22%232fb8ff%22 stroke-width=%224%22/%3E%3Ccircle cx=%2216%22 cy=%2216%22 r=%224%22 fill=%22%23f4f8ff%22/%3E%3C/svg%3E">
+    <link rel="stylesheet" href="src/ui.css">
+    <style>
+      body {
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        padding: 4vh 4vw;
+        overflow: hidden;
+        background: radial-gradient(ellipse at top, #123a7a, #06122e 70%);
+      }
+
+      h1 {
+        font-size: clamp(48px, 8vw, 120px);
+      }
+
+      .cols {
+        display: grid;
+        grid-template-columns: 2fr 1fr;
+        gap: 4vw;
+        width: min(1400px, 100%);
+        margin-top: 3vh;
+      }
+
+      table {
+        width: 100%;
+        border-collapse: collapse;
+        font-size: clamp(22px, 2.6vw, 40px);
+      }
+
+      td {
+        padding: .35em .4em;
+        border-bottom: 1px solid rgba(255, 255, 255, .1);
+      }
+
+      td.r {
+        text-align: right;
+        font-weight: 800;
+      }
+
+      td.n {
+        color: #9fb3d9;
+        width: 2.2em;
+      }
+
+      td.i {
+        letter-spacing: .2em;
+        font-weight: 900;
+      }
+
+      td.s {
+        color: #9fb3d9;
+        font-size: .55em;
+        text-align: right;
+      }
+
+      tr.new td {
+        color: #ffd166;
+      }
+
+      tr:first-child td.i, tr:first-child td.r {
+        color: #2fb8ff;
+      }
+
+      .side table {
+        font-size: clamp(18px, 1.8vw, 28px);
+      }
+
+      .empty {
+        color: #9fb3d9;
+        font-size: 28px;
+        padding: 2vh 0;
+      }
+
+      .hint {
+        position: fixed;
+        bottom: 2vh;
+        color: #9fb3d9;
+        font-size: 13px;
+        letter-spacing: .15em;
+      }
+    </style>
+</head>
+<body>
+<h1>SKY<span>FLICK</span></h1>
+<p class="tag" id="today-label">TODAY'S LEADERBOARD</p>
+<div class="cols">
+    <div><h3>TODAY · TOP 10</h3>
+        <table id="today"></table>
+    </div>
+    <div class="side"><h3>ALL-TIME · TOP 5</h3>
+        <table id="alltime"></table>
+        <h3 style="margin-top:4vh">RUNS TODAY</h3>
+        <div id="runs" class="v">0</div>
+    </div>
+</div>
+<p class="hint">updates live from the game on this machine · works offline · E = export CSV</p>
+<script type="module">
+  import { topToday, topAllTime, loadScores, dayKey, onScoresChanged, toCSV } from './src/leaderboard.js';
+
+  let lastNewest = null;
+
+  function row(s, i, newest, compact) {
+    return `<tr class="${s.id === newest ? 'new' : ''}"><td class="n">${i + 1}</td><td class="i">${s.initials}</td>`
+      + (compact ? '' : `<td class="s">${s.acc}% · ${s.rt || '-'} ms</td>`)
+      + `<td class="r">${s.score.toLocaleString()}</td></tr>`;
+  }
+
+  function render() {
+    const all = loadScores();
+    const newest = all.length ? all[all.length - 1].id : null;
+    const today = topToday(10), allTime = topAllTime(5);
+    document.getElementById('today').innerHTML = today.length
+      ? today.map((s, i) => row(s, i, newest, false)).join('') : '<tr><td class="empty">no runs yet today</td></tr>';
+    document.getElementById('alltime').innerHTML = allTime.map((s, i) => row(s, i, newest, true)).join('');
+    document.getElementById('runs').textContent = all.filter((s) => s.day === dayKey()).length;
+    lastNewest = newest;
+  }
+
+  render();
+  onScoresChanged(render);
+  setInterval(render, 60000);   // rolls over to a fresh board at midnight
+  window.addEventListener('keydown', (e) => {
+    if (e.code !== 'KeyE') return;
+    const a = document.createElement('a');
+    a.href = URL.createObjectURL(new Blob([toCSV()], { type: 'text/csv' }));
+    a.download = `skyflick-scores-${dayKey()}.csv`;
+    a.click();
+  });
+</script>
+</body>
+</html>

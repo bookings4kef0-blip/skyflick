@@ -1,0 +1,5 @@
+node_modules/
+.DS_Store
+docs/*.mp4
+.idea/workspace.xml
+.idea/shelf/

@@ -1,0 +1,17 @@
+{
+  "name": "skyflick",
+  "version": "1.0.0",
+  "description": "SKYFLICK: a 60-second, mouse-only aim and reaction trainer for esports event booths, with an offline live leaderboard.",
+  "private": true,
+  "type": "module",
+  "license": "MIT",
+  "scripts": {
+    "start": "python3 -m http.server 8080"
+  },
+  "devDependencies": {
+    "@types/three": "0.170.0"
+  },
+  "dependencies": {
+    "three": "0.170.0"
+  }
+}

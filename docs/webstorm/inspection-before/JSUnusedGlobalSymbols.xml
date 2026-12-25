@@ -1,0 +1,69 @@
+<problems is_local_tool="true">
+<problem>
+  <file>file://$PROJECT_DIR$/src/main.js</file>
+  <line>242</line>
+  <module>skyflick</module>
+  <entry_point TYPE="file" FQNAME="file://$PROJECT_DIR$/src/main.js" />
+  <problem_class id="JSUnusedGlobalSymbols" severity="WEAK WARNING" attribute_key="INFO_ATTRIBUTES">Unused global symbol</problem_class>
+  <description>Unused function step</description>
+  <highlighted_element>step</highlighted_element>
+  <language>JavaScript</language>
+  <offset>4</offset>
+  <length>4</length>
+</problem><problem>
+  <file>file://$PROJECT_DIR$/src/main.js</file>
+  <line>243</line>
+  <module>skyflick</module>
+  <entry_point TYPE="file" FQNAME="file://$PROJECT_DIR$/src/main.js" />
+  <problem_class id="JSUnusedGlobalSymbols" severity="WEAK WARNING" attribute_key="INFO_ATTRIBUTES">Unused global symbol</problem_class>
+  <description>Unused property clock</description>
+  <highlighted_element>clock</highlighted_element>
+  <language>JavaScript</language>
+  <offset>4</offset>
+  <length>5</length>
+</problem><problem>
+  <file>file://$PROJECT_DIR$/src/main.js</file>
+  <line>244</line>
+  <module>skyflick</module>
+  <entry_point TYPE="file" FQNAME="file://$PROJECT_DIR$/src/main.js" />
+  <problem_class id="JSUnusedGlobalSymbols" severity="WEAK WARNING" attribute_key="INFO_ATTRIBUTES">Unused global symbol</problem_class>
+  <description>Unused property mode</description>
+  <highlighted_element>mode</highlighted_element>
+  <language>JavaScript</language>
+  <offset>4</offset>
+  <length>4</length>
+</problem><problem>
+  <file>file://$PROJECT_DIR$/src/main.js</file>
+  <line>246</line>
+  <module>skyflick</module>
+  <entry_point TYPE="file" FQNAME="file://$PROJECT_DIR$/src/main.js" />
+  <problem_class id="JSUnusedGlobalSymbols" severity="WEAK WARNING" attribute_key="INFO_ATTRIBUTES">Unused global symbol</problem_class>
+  <description>Unused function typeInitials</description>
+  <highlighted_element>typeInitials</highlighted_element>
+  <language>JavaScript</language>
+  <offset>4</offset>
+  <length>12</length>
+</problem><problem>
+  <file>file://$PROJECT_DIR$/src/main.js</file>
+  <line>247</line>
+  <module>skyflick</module>
+  <entry_point TYPE="file" FQNAME="file://$PROJECT_DIR$/src/main.js" />
+  <problem_class id="JSUnusedGlobalSymbols" severity="WEAK WARNING" attribute_key="INFO_ATTRIBUTES">Unused global symbol</problem_class>
+  <description>Unused property save</description>
+  <highlighted_element>save</highlighted_element>
+  <language>JavaScript</language>
+  <offset>4</offset>
+  <length>4</length>
+</problem><problem>
+  <file>file://$PROJECT_DIR$/src/main.js</file>
+  <line>248</line>
+  <module>skyflick</module>
+  <entry_point TYPE="file" FQNAME="file://$PROJECT_DIR$/src/main.js" />
+  <problem_class id="JSUnusedGlobalSymbols" severity="WEAK WARNING" attribute_key="INFO_ATTRIBUTES">Unused global symbol</problem_class>
+  <description>Unused property wav</description>
+  <highlighted_element>wav</highlighted_element>
+  <language>JavaScript</language>
+  <offset>4</offset>
+  <length>3</length>
+</problem>
+</problems>

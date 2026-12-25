@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1, user-scalable=no">
+    <title>SKYFLICK: a 60-second booth aim trainer</title>
+    <link rel="icon"
+          href="data:image/svg+xml,%3Csvg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 32 32%22%3E%3Ccircle cx=%2216%22 cy=%2216%22 r=%2213%22 fill=%22none%22 stroke=%22%232fb8ff%22 stroke-width=%224%22/%3E%3Ccircle cx=%2216%22 cy=%2216%22 r=%224%22 fill=%22%23f4f8ff%22/%3E%3C/svg%3E">
+    <link rel="stylesheet" href="src/ui.css">
+</head>
+<body>
+<canvas id="stage"></canvas>
+<div id="crosshair"></div>
+
+<div id="hud" class="hidden">
+    <div class="hud-top">
+        <div class="hud-block"><span class="k">SCORE</span><span id="hud-score" class="v">0</span></div>
+        <div class="hud-block center"><span id="hud-stage" class="stage">REACT</span>
+            <div class="bar">
+                <div id="hud-time"></div>
+            </div>
+        </div>
+        <div class="hud-block right"><span class="k">COMBO</span><span id="hud-combo" class="v">x1</span></div>
+    </div>
+    <div id="hud-pop" class="pop"></div>
+</div>
+
+<section id="attract" class="screen">
+    <h1>SKY<span>FLICK</span></h1>
+    <p class="tag">60 seconds. Three drills. How high can you go?</p>
+    <div class="drills">
+        <div><b>REACT</b><span>hit each orb the instant it appears</span></div>
+        <div><b>TRACK</b><span>stay on targets that move</span></div>
+        <div><b>FLICK</b><span>snap across the sky, skip the red decoys</span></div>
+    </div>
+    <button id="play" class="cta">CLICK TO PLAY</button>
+    <div class="mini-board"><h3>TODAY'S TOP 5</h3>
+        <ol id="attract-board"></ol>
+    </div>
+    <p class="foot">mouse or touch only · no tutorial needed</p>
+</section>
+
+<section id="countdown" class="screen hidden">
+    <div id="count-n">3</div>
+</section>
+
+<section id="results" class="screen hidden">
+    <h2>RUN COMPLETE</h2>
+    <div id="res-score" class="big">0</div>
+    <div class="stats">
+        <div><span class="k">ACCURACY</span><span id="res-acc" class="v">0%</span></div>
+        <div><span class="k">AVG REACTION</span><span id="res-rt" class="v">0 ms</span></div>
+        <div><span class="k">FASTEST FLICK</span><span id="res-flick" class="v">-</span></div>
+        <div><span class="k">BEST COMBO</span><span id="res-combo" class="v">x1</span></div>
+    </div>
+    <div id="res-rank" class="rank"></div>
+    <div id="initials" class="initials">
+        <p>ENTER YOUR INITIALS</p>
+        <div class="wheels">
+            <div class="wheel" data-i="0">
+                <button class="up">▲</button>
+                <span>A</span>
+                <button class="dn">▼</button>
+            </div>
+            <div class="wheel" data-i="1">
+                <button class="up">▲</button>
+                <span>A</span>
+                <button class="dn">▼</button>
+            </div>
+            <div class="wheel" data-i="2">
+                <button class="up">▲</button>
+                <span>A</span>
+                <button class="dn">▼</button>
+            </div>
+        </div>
+        <button id="save" class="cta small">SAVE SCORE</button>
+    </div>
+    <p id="res-next" class="foot"></p>
+</section>
+
+<script type="importmap">{ "imports": { "three": "./vendor/three.module.min.js" } }</script>
+<script type="module" src="src/main.js"></script>
+</body>
+</html>

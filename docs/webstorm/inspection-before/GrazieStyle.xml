@@ -1,0 +1,14 @@
+<problems is_local_tool="true">
+<problem>
+  <file>file://$PROJECT_DIR$/src/leaderboard.js</file>
+  <line>51</line>
+  <module>skyflick</module>
+  <entry_point TYPE="file" FQNAME="file://$PROJECT_DIR$/src/leaderboard.js" />
+  <problem_class id="GrazieStyle" severity="STYLE_SUGGESTION" attribute_key="TEXT_STYLE_SUGGESTION">Style</problem_class>
+  <description>British roots ending with '-our' usually have '-or' in American English</description>
+  <highlighted_element>favour</highlighted_element>
+  <language>JavaScript</language>
+  <offset>76</offset>
+  <length>6</length>
+</problem>
+</problems>

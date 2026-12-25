@@ -1,0 +1,312 @@
+<problems is_local_tool="true">
+<problem>
+  <file>file://$PROJECT_DIR$/src/audio.js</file>
+  <line>18</line>
+  <module>skyflick</module>
+  <entry_point TYPE="file" FQNAME="file://$PROJECT_DIR$/src/audio.js" />
+  <problem_class id="JSUnresolvedReference" severity="WARNING" attribute_key="INFO_ATTRIBUTES">Unresolved reference</problem_class>
+  <description>Unresolved variable webkitAudioContext</description>
+  <highlighted_element>webkitAudioContext</highlighted_element>
+  <language>JavaScript</language>
+  <offset>45</offset>
+  <length>18</length>
+</problem>
+<problem>
+  <file>file://$PROJECT_DIR$/src/game.js</file>
+  <line>46</line>
+  <module>skyflick</module>
+  <entry_point TYPE="file" FQNAME="file://$PROJECT_DIR$/src/game.js" />
+  <problem_class id="JSUnresolvedReference" severity="WARNING" attribute_key="INFO_ATTRIBUTES">Unresolved reference</problem_class>
+  <description>&lt;html&gt;Unresolved function or method &lt;code&gt;&lt;span style=&quot;&quot;&gt;getY()&lt;/span&gt;&lt;/code&gt;&lt;/html&gt;</description>
+  <highlighted_element>getY</highlighted_element>
+  <language>JavaScript</language>
+  <offset>18</offset>
+  <length>4</length>
+</problem><problem>
+  <file>file://$PROJECT_DIR$/src/game.js</file>
+  <line>47</line>
+  <module>skyflick</module>
+  <entry_point TYPE="file" FQNAME="file://$PROJECT_DIR$/src/game.js" />
+  <problem_class id="JSUnresolvedReference" severity="WARNING" attribute_key="INFO_ATTRIBUTES">Unresolved reference</problem_class>
+  <description>&lt;html&gt;Unresolved function or method &lt;code&gt;&lt;span style=&quot;&quot;&gt;lerp()&lt;/span&gt;&lt;/code&gt;&lt;/html&gt;</description>
+  <highlighted_element>lerp</highlighted_element>
+  <language>JavaScript</language>
+  <offset>36</offset>
+  <length>4</length>
+</problem><problem>
+  <file>file://$PROJECT_DIR$/src/game.js</file>
+  <line>47</line>
+  <module>skyflick</module>
+  <entry_point TYPE="file" FQNAME="file://$PROJECT_DIR$/src/game.js" />
+  <problem_class id="JSUnresolvedReference" severity="WARNING" attribute_key="INFO_ATTRIBUTES">Unresolved reference</problem_class>
+  <description>&lt;html&gt;Unresolved function or method &lt;code&gt;&lt;span style=&quot;&quot;&gt;lerp()&lt;/span&gt;&lt;/code&gt;&lt;/html&gt;</description>
+  <highlighted_element>lerp</highlighted_element>
+  <language>JavaScript</language>
+  <offset>63</offset>
+  <length>4</length>
+</problem><problem>
+  <file>file://$PROJECT_DIR$/src/game.js</file>
+  <line>56</line>
+  <module>skyflick</module>
+  <entry_point TYPE="file" FQNAME="file://$PROJECT_DIR$/src/game.js" />
+  <problem_class id="JSUnresolvedReference" severity="WARNING" attribute_key="INFO_ATTRIBUTES">Unresolved reference</problem_class>
+  <description>&lt;html&gt;Unresolved function or method &lt;code&gt;&lt;span style=&quot;&quot;&gt;randomDirection()&lt;/span&gt;&lt;/code&gt;&lt;/html&gt;</description>
+  <highlighted_element>randomDirection</highlighted_element>
+  <language>JavaScript</language>
+  <offset>36</offset>
+  <length>15</length>
+</problem><problem>
+  <file>file://$PROJECT_DIR$/src/game.js</file>
+  <line>56</line>
+  <module>skyflick</module>
+  <entry_point TYPE="file" FQNAME="file://$PROJECT_DIR$/src/game.js" />
+  <problem_class id="JSUnresolvedReference" severity="WARNING" attribute_key="INFO_ATTRIBUTES">Unresolved reference</problem_class>
+  <description>&lt;html&gt;Unresolved function or method &lt;code&gt;&lt;span style=&quot;&quot;&gt;multiplyScalar()&lt;/span&gt;&lt;/code&gt;&lt;/html&gt;</description>
+  <highlighted_element>multiplyScalar</highlighted_element>
+  <language>JavaScript</language>
+  <offset>54</offset>
+  <length>14</length>
+</problem><problem>
+  <file>file://$PROJECT_DIR$/src/game.js</file>
+  <line>73</line>
+  <module>skyflick</module>
+  <entry_point TYPE="file" FQNAME="file://$PROJECT_DIR$/src/game.js" />
+  <problem_class id="JSUnresolvedReference" severity="WARNING" attribute_key="INFO_ATTRIBUTES">Unresolved reference</problem_class>
+  <description>&lt;html&gt;Unresolved function or method &lt;code&gt;&lt;span style=&quot;&quot;&gt;setScalar()&lt;/span&gt;&lt;/code&gt;&lt;/html&gt;</description>
+  <highlighted_element>setScalar</highlighted_element>
+  <language>JavaScript</language>
+  <offset>16</offset>
+  <length>9</length>
+</problem><problem>
+  <file>file://$PROJECT_DIR$/src/game.js</file>
+  <line>77</line>
+  <module>skyflick</module>
+  <entry_point TYPE="file" FQNAME="file://$PROJECT_DIR$/src/game.js" />
+  <problem_class id="JSUnresolvedReference" severity="WARNING" attribute_key="INFO_ATTRIBUTES">Unresolved reference</problem_class>
+  <description>Unresolved variable userData</description>
+  <highlighted_element>userData</highlighted_element>
+  <language>JavaScript</language>
+  <offset>8</offset>
+  <length>8</length>
+</problem><problem>
+  <file>file://$PROJECT_DIR$/src/game.js</file>
+  <line>85</line>
+  <module>skyflick</module>
+  <entry_point TYPE="file" FQNAME="file://$PROJECT_DIR$/src/game.js" />
+  <problem_class id="JSUnresolvedReference" severity="WARNING" attribute_key="INFO_ATTRIBUTES">Unresolved reference</problem_class>
+  <description>Unresolved variable material</description>
+  <highlighted_element>material</highlighted_element>
+  <language>JavaScript</language>
+  <offset>9</offset>
+  <length>8</length>
+</problem><problem>
+  <file>file://$PROJECT_DIR$/src/game.js</file>
+  <line>86</line>
+  <module>skyflick</module>
+  <entry_point TYPE="file" FQNAME="file://$PROJECT_DIR$/src/game.js" />
+  <problem_class id="JSUnresolvedReference" severity="WARNING" attribute_key="INFO_ATTRIBUTES">Unresolved reference</problem_class>
+  <description>Unresolved variable material</description>
+  <highlighted_element>material</highlighted_element>
+  <language>JavaScript</language>
+  <offset>9</offset>
+  <length>8</length>
+</problem><problem>
+  <file>file://$PROJECT_DIR$/src/game.js</file>
+  <line>171</line>
+  <module>skyflick</module>
+  <entry_point TYPE="file" FQNAME="file://$PROJECT_DIR$/src/game.js" />
+  <problem_class id="JSUnresolvedReference" severity="WARNING" attribute_key="INFO_ATTRIBUTES">Unresolved reference</problem_class>
+  <description>&lt;html&gt;Unresolved function or method &lt;code&gt;&lt;span style=&quot;&quot;&gt;project()&lt;/span&gt;&lt;/code&gt;&lt;/html&gt;</description>
+  <highlighted_element>project</highlighted_element>
+  <language>JavaScript</language>
+  <offset>24</offset>
+  <length>7</length>
+</problem><problem>
+  <file>file://$PROJECT_DIR$/src/game.js</file>
+  <line>186</line>
+  <module>skyflick</module>
+  <entry_point TYPE="file" FQNAME="file://$PROJECT_DIR$/src/game.js" />
+  <problem_class id="JSUnresolvedReference" severity="WARNING" attribute_key="INFO_ATTRIBUTES">Unresolved reference</problem_class>
+  <description>&lt;html&gt;Unresolved function or method &lt;code&gt;&lt;span style=&quot;&quot;&gt;copy()&lt;/span&gt;&lt;/code&gt;&lt;/html&gt;</description>
+  <highlighted_element>copy</highlighted_element>
+  <language>JavaScript</language>
+  <offset>19</offset>
+  <length>4</length>
+</problem><problem>
+  <file>file://$PROJECT_DIR$/src/game.js</file>
+  <line>188</line>
+  <module>skyflick</module>
+  <entry_point TYPE="file" FQNAME="file://$PROJECT_DIR$/src/game.js" />
+  <problem_class id="JSUnresolvedReference" severity="WARNING" attribute_key="INFO_ATTRIBUTES">Unresolved reference</problem_class>
+  <description>&lt;html&gt;Unresolved function or method &lt;code&gt;&lt;span style=&quot;&quot;&gt;setScalar()&lt;/span&gt;&lt;/code&gt;&lt;/html&gt;</description>
+  <highlighted_element>setScalar</highlighted_element>
+  <language>JavaScript</language>
+  <offset>16</offset>
+  <length>9</length>
+</problem><problem>
+  <file>file://$PROJECT_DIR$/src/game.js</file>
+  <line>195</line>
+  <module>skyflick</module>
+  <entry_point TYPE="file" FQNAME="file://$PROJECT_DIR$/src/game.js" />
+  <problem_class id="JSUnresolvedReference" severity="WARNING" attribute_key="INFO_ATTRIBUTES">Unresolved reference</problem_class>
+  <description>Unresolved variable userData</description>
+  <highlighted_element>userData</highlighted_element>
+  <language>JavaScript</language>
+  <offset>8</offset>
+  <length>8</length>
+</problem><problem>
+  <file>file://$PROJECT_DIR$/src/game.js</file>
+  <line>208</line>
+  <module>skyflick</module>
+  <entry_point TYPE="file" FQNAME="file://$PROJECT_DIR$/src/game.js" />
+  <problem_class id="JSUnresolvedReference" severity="WARNING" attribute_key="INFO_ATTRIBUTES">Unresolved reference</problem_class>
+  <description>&lt;html&gt;Unresolved function or method &lt;code&gt;&lt;span style=&quot;&quot;&gt;copy()&lt;/span&gt;&lt;/code&gt;&lt;/html&gt;</description>
+  <highlighted_element>copy</highlighted_element>
+  <language>JavaScript</language>
+  <offset>17</offset>
+  <length>4</length>
+</problem><problem>
+  <file>file://$PROJECT_DIR$/src/game.js</file>
+  <line>209</line>
+  <module>skyflick</module>
+  <entry_point TYPE="file" FQNAME="file://$PROJECT_DIR$/src/game.js" />
+  <problem_class id="JSUnresolvedReference" severity="WARNING" attribute_key="INFO_ATTRIBUTES">Unresolved reference</problem_class>
+  <description>&lt;html&gt;Unresolved function or method &lt;code&gt;&lt;span style=&quot;&quot;&gt;randomDirection()&lt;/span&gt;&lt;/code&gt;&lt;/html&gt;</description>
+  <highlighted_element>randomDirection</highlighted_element>
+  <language>JavaScript</language>
+  <offset>36</offset>
+  <length>15</length>
+</problem><problem>
+  <file>file://$PROJECT_DIR$/src/game.js</file>
+  <line>209</line>
+  <module>skyflick</module>
+  <entry_point TYPE="file" FQNAME="file://$PROJECT_DIR$/src/game.js" />
+  <problem_class id="JSUnresolvedReference" severity="WARNING" attribute_key="INFO_ATTRIBUTES">Unresolved reference</problem_class>
+  <description>&lt;html&gt;Unresolved function or method &lt;code&gt;&lt;span style=&quot;&quot;&gt;multiplyScalar()&lt;/span&gt;&lt;/code&gt;&lt;/html&gt;</description>
+  <highlighted_element>multiplyScalar</highlighted_element>
+  <language>JavaScript</language>
+  <offset>54</offset>
+  <length>14</length>
+</problem><problem>
+  <file>file://$PROJECT_DIR$/src/game.js</file>
+  <line>231</line>
+  <module>skyflick</module>
+  <entry_point TYPE="file" FQNAME="file://$PROJECT_DIR$/src/game.js" />
+  <problem_class id="JSUnresolvedReference" severity="WARNING" attribute_key="INFO_ATTRIBUTES">Unresolved reference</problem_class>
+  <description>Unresolved variable userData</description>
+  <highlighted_element>userData</highlighted_element>
+  <language>JavaScript</language>
+  <offset>29</offset>
+  <length>8</length>
+</problem><problem>
+  <file>file://$PROJECT_DIR$/src/game.js</file>
+  <line>270</line>
+  <module>skyflick</module>
+  <entry_point TYPE="file" FQNAME="file://$PROJECT_DIR$/src/game.js" />
+  <problem_class id="JSUnresolvedReference" severity="WARNING" attribute_key="INFO_ATTRIBUTES">Unresolved reference</problem_class>
+  <description>&lt;html&gt;Unresolved function or method &lt;code&gt;&lt;span style=&quot;&quot;&gt;multiplyScalar()&lt;/span&gt;&lt;/code&gt;&lt;/html&gt;</description>
+  <highlighted_element>multiplyScalar</highlighted_element>
+  <language>JavaScript</language>
+  <offset>20</offset>
+  <length>14</length>
+</problem><problem>
+  <file>file://$PROJECT_DIR$/src/game.js</file>
+  <line>284</line>
+  <module>skyflick</module>
+  <entry_point TYPE="file" FQNAME="file://$PROJECT_DIR$/src/game.js" />
+  <problem_class id="JSUnresolvedReference" severity="WARNING" attribute_key="INFO_ATTRIBUTES">Unresolved reference</problem_class>
+  <description>Unresolved variable userData</description>
+  <highlighted_element>userData</highlighted_element>
+  <language>JavaScript</language>
+  <offset>24</offset>
+  <length>8</length>
+</problem><problem>
+  <file>file://$PROJECT_DIR$/src/game.js</file>
+  <line>294</line>
+  <module>skyflick</module>
+  <entry_point TYPE="file" FQNAME="file://$PROJECT_DIR$/src/game.js" />
+  <problem_class id="JSUnresolvedReference" severity="WARNING" attribute_key="INFO_ATTRIBUTES">Unresolved reference</problem_class>
+  <description>&lt;html&gt;Unresolved function or method &lt;code&gt;&lt;span style=&quot;&quot;&gt;addScaledVector()&lt;/span&gt;&lt;/code&gt;&lt;/html&gt;</description>
+  <highlighted_element>addScaledVector</highlighted_element>
+  <language>JavaScript</language>
+  <offset>19</offset>
+  <length>15</length>
+</problem><problem>
+  <file>file://$PROJECT_DIR$/src/game.js</file>
+  <line>296</line>
+  <module>skyflick</module>
+  <entry_point TYPE="file" FQNAME="file://$PROJECT_DIR$/src/game.js" />
+  <problem_class id="JSUnresolvedReference" severity="WARNING" attribute_key="INFO_ATTRIBUTES">Unresolved reference</problem_class>
+  <description>Unresolved variable material</description>
+  <highlighted_element>material</highlighted_element>
+  <language>JavaScript</language>
+  <offset>10</offset>
+  <length>8</length>
+</problem><problem>
+  <file>file://$PROJECT_DIR$/src/game.js</file>
+  <line>297</line>
+  <module>skyflick</module>
+  <entry_point TYPE="file" FQNAME="file://$PROJECT_DIR$/src/game.js" />
+  <problem_class id="JSUnresolvedReference" severity="WARNING" attribute_key="INFO_ATTRIBUTES">Unresolved reference</problem_class>
+  <description>Unresolved variable rotation</description>
+  <highlighted_element>rotation</highlighted_element>
+  <language>JavaScript</language>
+  <offset>10</offset>
+  <length>8</length>
+</problem><problem>
+  <file>file://$PROJECT_DIR$/src/game.js</file>
+  <line>342</line>
+  <module>skyflick</module>
+  <entry_point TYPE="file" FQNAME="file://$PROJECT_DIR$/src/game.js" />
+  <problem_class id="JSUnresolvedReference" severity="WARNING" attribute_key="INFO_ATTRIBUTES">Unresolved reference</problem_class>
+  <description>&lt;html&gt;Unresolved function or method &lt;code&gt;&lt;span style=&quot;&quot;&gt;setScalar()&lt;/span&gt;&lt;/code&gt;&lt;/html&gt;</description>
+  <highlighted_element>setScalar</highlighted_element>
+  <language>JavaScript</language>
+  <offset>20</offset>
+  <length>9</length>
+</problem><problem>
+  <file>file://$PROJECT_DIR$/src/game.js</file>
+  <line>343</line>
+  <module>skyflick</module>
+  <entry_point TYPE="file" FQNAME="file://$PROJECT_DIR$/src/game.js" />
+  <problem_class id="JSUnresolvedReference" severity="WARNING" attribute_key="INFO_ATTRIBUTES">Unresolved reference</problem_class>
+  <description>Unresolved variable rotation</description>
+  <highlighted_element>rotation</highlighted_element>
+  <language>JavaScript</language>
+  <offset>13</offset>
+  <length>8</length>
+</problem><problem>
+  <file>file://$PROJECT_DIR$/src/game.js</file>
+  <line>344</line>
+  <module>skyflick</module>
+  <entry_point TYPE="file" FQNAME="file://$PROJECT_DIR$/src/game.js" />
+  <problem_class id="JSUnresolvedReference" severity="WARNING" attribute_key="INFO_ATTRIBUTES">Unresolved reference</problem_class>
+  <description>Unresolved variable rotation</description>
+  <highlighted_element>rotation</highlighted_element>
+  <language>JavaScript</language>
+  <offset>13</offset>
+  <length>8</length>
+</problem><problem>
+  <file>file://$PROJECT_DIR$/src/game.js</file>
+  <line>345</line>
+  <module>skyflick</module>
+  <entry_point TYPE="file" FQNAME="file://$PROJECT_DIR$/src/game.js" />
+  <problem_class id="JSUnresolvedReference" severity="WARNING" attribute_key="INFO_ATTRIBUTES">Unresolved reference</problem_class>
+  <description>Unresolved variable rotation</description>
+  <highlighted_element>rotation</highlighted_element>
+  <language>JavaScript</language>
+  <offset>13</offset>
+  <length>8</length>
+</problem><problem>
+  <file>file://$PROJECT_DIR$/src/game.js</file>
+  <line>348</line>
+  <module>skyflick</module>
+  <entry_point TYPE="file" FQNAME="file://$PROJECT_DIR$/src/game.js" />
+  <problem_class id="JSUnresolvedReference" severity="WARNING" attribute_key="INFO_ATTRIBUTES">Unresolved reference</problem_class>
+  <description>&lt;html&gt;Unresolved function or method &lt;code&gt;&lt;span style=&quot;&quot;&gt;setScalar()&lt;/span&gt;&lt;/code&gt;&lt;/html&gt;</description>
+  <highlighted_element>setScalar</highlighted_element>
+  <language>JavaScript</language>
+  <offset>19</offset>
+  <length>9</length>
+</problem>
+</problems>

@@ -1,0 +1,14 @@
+<problems is_local_tool="true">
+<problem>
+  <file>file://$PROJECT_DIR$/src/game.js</file>
+  <line>1</line>
+  <module>skyflick</module>
+  <entry_point TYPE="file" FQNAME="file://$PROJECT_DIR$/src/game.js" />
+  <problem_class id="NpmUsedModulesInstalled" severity="WEAK WARNING" attribute_key="INFO_ATTRIBUTES">Missing module dependency</problem_class>
+  <description>Module is not listed in package.json dependencies</description>
+  <highlighted_element>'three'</highlighted_element>
+  <language>JavaScript</language>
+  <offset>23</offset>
+  <length>7</length>
+</problem>
+</problems>
